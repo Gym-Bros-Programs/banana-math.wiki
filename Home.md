@@ -1,1 +1,3 @@
-Welcome to the banana-math wiki!
+Welcome!
+
+Check out the conventions we decided on

@@ -10,7 +10,7 @@ Reminder there are no dedicated roles, so if you see something you want to try, 
 
 
 ***
-June 11 2024
+Updated: June 11 2024
 
 Things to talk about in Stand up:
 

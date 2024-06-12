@@ -1,14 +1,14 @@
-Updated: June 11 2024
+Updated: June 12 2024
 
 Things to talk about in Stand up:
 
-1. Things that are stopping the work from getting done
+1. Are there things that are stopping your work from getting done
 
-2. What progress has been made on your ticket (Big points only)
+2. Progress on your task and if you need help (big points only)
 
-3. Goals for next meeting
+3. Your goal by next standup
 
-4. How you doing? /5 (If below 3 this means you need help!)
+4. How you doing? out of 5 (If below 3 this means you need help!)
 
 Each number should have 2-3 lines MAX
 
